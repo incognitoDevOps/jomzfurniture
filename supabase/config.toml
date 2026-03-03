@@ -1,0 +1,19 @@
+project_id = "khtoasforvvrqcyisvzb"
+
+[functions.mpesa-stk-push]
+verify_jwt = false
+
+[functions.mpesa-callback]
+verify_jwt = false
+
+[functions.send-order-notification]
+verify_jwt = false
+
+[functions.pesapal-submit-order]
+verify_jwt = false
+
+[functions.pesapal-ipn]
+verify_jwt = false
+
+[functions.delivery-reminder-alerts]
+verify_jwt = false
